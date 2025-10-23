@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+*.egg-info/
+.env
+.venv/
+venv/
+env/
+
+# --- Jupyter / Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- Data files ---
+# (Keep only small demo CSVs; ignore large or private data)
+data/*.csv
+!data/weekly_gmv.csv
+!data/top_skus.csv
+!data/seller_perf.csv
+!data/orders_processed.csv
+
+# --- Streamlit cache ---
+.streamlit/
+.streamlit/secrets.toml
+.cache/
+
+# --- Logs ---
+*.log
+
+# --- macOS / Windows system files ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code settings ---
+.vscode/
+
+# --- Environment files ---
+*.env
+.env.local
