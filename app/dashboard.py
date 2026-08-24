@@ -19,7 +19,7 @@ APP_DIR  = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.normpath(os.path.join(APP_DIR, "..", "data"))
 SCRIPTS  = os.path.normpath(os.path.join(APP_DIR, "..", "scripts"))
 
-_needs_setup = not os.path.exists(os.path.join(DATA_DIR, "sku_kpis.csv"))
+_needs_setup = not os.path.exists(os.path.join(DATA_DIR, "zepto_timeseries.csv"))
 if _needs_setup:
     # Show a placeholder page while we build the data
     st.set_page_config(page_title="Zepto Analytics — Setting up...", page_icon="⚡", layout="centered")
@@ -48,8 +48,6 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-APP_DIR  = os.path.dirname(__file__)
-DATA_DIR = os.path.normpath(os.path.join(APP_DIR, "..", "data"))
 
 # ── CSS ─────────────────────────────────────────────────────────────────────────
 st.markdown("""
