@@ -4,7 +4,7 @@ A Streamlit dashboard that analyzes Zepto's product catalog — pricing, stock l
 
 Built using real product data scraped from Zepto's app, with demand history generated from actual prices and category patterns.
 
-**Live demo →** [zepto-analytics.streamlit.app](https://zepto-analytics.streamlit.app)
+**Live demo →** [sales-insights-by-bishal.streamlit.app](https://sales-insights-by-bishal.streamlit.app/)
 
 ---
 
