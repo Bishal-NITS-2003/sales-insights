@@ -16,15 +16,19 @@ env/
 .ipynb_checkpoints/
 
 # --- Data files ---
-# (Keep only small demo CSVs; ignore large or private data)
+# Commit small pre-computed CSVs (needed for cloud deploy)
 data/*.csv
+!data/zepto_products.csv
+!data/supply_chain_kpis.csv
 !data/weekly_gmv.csv
-!data/top_skus.csv
-!data/seller_perf.csv
-!data/orders_processed.csv
+!data/category_summary.csv
+!data/sku_kpis.csv
+!data/sku_forecasts.csv
+!data/discount_analysis.csv
+# Ignore the large generated timeseries (220 MB — regenerated at runtime)
+data/zepto_timeseries.csv
 
-# --- Streamlit cache ---
-.streamlit/
+# --- Streamlit config ---
 .streamlit/secrets.toml
 .cache/
 
