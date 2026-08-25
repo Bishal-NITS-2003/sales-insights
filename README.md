@@ -40,21 +40,25 @@ This dashboard tries to answer those questions:
 
 ## Screenshots
 
-*(Create an `assets/` folder and drop your screenshots there, then uncomment these lines to display them)*
 
-<!-- 
 ### 1. Overview Dashboard
 ![Overview Dashboard](assets/overview.png)
 
-### 2. Demand Forecasting
+### 2. Pricing & Discounts
+![Pricing & Discounts](assets/pricing.png)
+
+### 3. Demand Forecasting
 ![Demand Forecasting](assets/forecasting.png)
 
-### 3. Inventory Planning
+### 4. Inventory Planning
 ![Inventory Planning](assets/inventory.png)
 
-### 4. ABC Analysis
-![ABC Analysis](assets/abc_analysis.png)
--->
+### 5. ABC Analysis
+![ABC Analysis](assets/abc.png)
+
+### 6. Recommendations
+![Recommendations](assets/recommendation.png)
+
 
 ---
 
