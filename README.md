@@ -38,6 +38,26 @@ This dashboard tries to answer those questions:
 
 ---
 
+## Screenshots
+
+*(Create an `assets/` folder and drop your screenshots there, then uncomment these lines to display them)*
+
+<!-- 
+### 1. Overview Dashboard
+![Overview Dashboard](assets/overview.png)
+
+### 2. Demand Forecasting
+![Demand Forecasting](assets/forecasting.png)
+
+### 3. Inventory Planning
+![Inventory Planning](assets/inventory.png)
+
+### 4. ABC Analysis
+![ABC Analysis](assets/abc_analysis.png)
+-->
+
+---
+
 ## Terms explained
 
 These are the supply chain terms you'll see throughout the dashboard:
