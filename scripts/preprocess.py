@@ -48,8 +48,9 @@ print(f"  Categories: {sorted(raw['Category'].unique())}")
 print("\nGenerating synthetic time-series demand data ...")
 np.random.seed(42)
 
-START_DATE = datetime(2023, 1, 1)
-END_DATE   = datetime(2024, 12, 31)
+# REDUCED TO 1 YEAR TO FIX STREAMLIT CLOUD MEMORY LIMIT
+START_DATE = datetime(2023, 7, 1)
+END_DATE   = datetime(2024, 6, 30)
 dates = pd.date_range(START_DATE, END_DATE, freq="D")
 N_DAYS = len(dates)
 
